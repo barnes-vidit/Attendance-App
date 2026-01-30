@@ -1,0 +1,36 @@
+{% extends "layout.html" %}
+
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-6">
+        <div class="card shadow-sm">
+            <div class="card-header bg-warning text-dark">Enroll New User</div>
+            <div class="card-body">
+                <div class="mb-3 text-center">
+                    <img id="preview" src="{{ url_for('enroll_feed') }}" class="img-fluid rounded border mb-3"
+                        style="max-height: 300px;">
+                    <br>
+                    <small>Ensure your face is clearly visible.</small>
+                </div>
+
+                <form action="/register_user" method="POST">
+                    <div class="mb-3">
+                        <label for="name" class="form-label">Full Name</label>
+                        <input type="text" class="form-control" id="name" name="name" required
+                            placeholder="e.g. Alice Smith">
+                    </div>
+                    <div class="d-grid">
+                        <button type="submit" class="btn btn-primary">📸 Capture & Register</button>
+                    </div>
+                </form>
+
+                {% if message %}
+                <div class="alert alert-info mt-3">
+                    {{ message }}
+                </div>
+                {% endif %}
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

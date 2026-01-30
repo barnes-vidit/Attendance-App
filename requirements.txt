@@ -1,0 +1,7 @@
+opencv-python>=4.5.0
+deepface>=0.0.75
+pandas>=1.3.0
+mediapipe>=0.8.9
+flask>=2.0.0
+numpy>=1.20.0
+# tf-keras is usually pulled by deepface but good to be explicit if needed

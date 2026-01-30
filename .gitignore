@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# VS Code
+.vscode/
+
+# Project Data (Optional - Keep data for demo? Usually gitignore data in prod)
+# We will ignore the database files to not commit user face data
+data/users.json
+data/attendance.csv
+data/*.jpg
+
+# DeepFace weights (if downloaded locally in .deepface hidden folder usually in home, but just in case)
+.deepface/
+weights/
